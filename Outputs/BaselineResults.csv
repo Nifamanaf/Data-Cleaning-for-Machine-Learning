@@ -1,0 +1,2 @@
+Strategy,Training Encounters,Validation Encounters,Encoded Features,Accuracy,Macro Precision,Macro Recall,Macro F1,Training Time (Seconds),Prediction Time (Seconds),Solver Iterations,Dataset SHA256,Partitions SHA256
+Baseline,59669,19756,2327,0.4920530471755416,0.44236177410036426,0.45957808314284576,0.4355820205071219,13.159905900000012,0.1646111000009114,10,0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97,14c60b5cb9154cd9fb820be24c1ba2d5d9f53fabad081bad3bc84b504063561e

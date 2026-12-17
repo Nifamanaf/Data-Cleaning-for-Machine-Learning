@@ -1,0 +1,15 @@
+{
+    "Strategy": "C02",
+    "Configuration": {
+        "missing_threshold": 1.0,
+        "imputation": "category",
+        "rare_min_count": 20
+    },
+    "Selection Metric": "Macro F1",
+    "Validation Score": 0.4367303572517441,
+    "Rare Benchmark Count": 20,
+    "Fingerprints": {
+        "Dataset SHA256": "0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97",
+        "Partitions SHA256": "14c60b5cb9154cd9fb820be24c1ba2d5d9f53fabad081bad3bc84b504063561e"
+    }
+}

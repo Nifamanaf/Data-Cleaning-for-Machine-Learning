@@ -1,0 +1,19 @@
+Strategy,Actual,Predicted,Count
+Baseline,NO,NO,5971
+Baseline,NO,>30,2684
+Baseline,NO,<30,1872
+Baseline,>30,NO,2311
+Baseline,>30,>30,2801
+Baseline,>30,<30,1988
+Baseline,<30,NO,610
+Baseline,<30,>30,699
+Baseline,<30,<30,982
+Selected cleaning,NO,NO,6091
+Selected cleaning,NO,>30,2592
+Selected cleaning,NO,<30,1844
+Selected cleaning,>30,NO,2350
+Selected cleaning,>30,>30,2742
+Selected cleaning,>30,<30,2008
+Selected cleaning,<30,NO,623
+Selected cleaning,<30,>30,680
+Selected cleaning,<30,<30,988
