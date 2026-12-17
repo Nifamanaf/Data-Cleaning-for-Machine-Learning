@@ -66,8 +66,3 @@ Missing-value thresholds, imputation methods, rare-category grouping and selecti
 ## Testing
 
 All eight functional and integration tests passed with zero failures and zero errors.
-
-## Project Links
-
-- GitHub Repository: [INSERT GITHUB REPOSITORY URL]
-- Video Demonstration: [INSERT VIDEO DEMONSTRATION URL]
